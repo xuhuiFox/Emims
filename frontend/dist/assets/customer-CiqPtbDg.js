@@ -1,0 +1,1 @@
+import{r as t}from"./request-DwQyWxDa.js";function u(e){return t.get("/base/customer/page",{params:e})}function s(){return t.get("/base/customer/all")}function o(e){return t.post("/base/customer",e)}function a(e){return t.put("/base/customer",e)}function n(e){return t.delete(`/base/customer/${e}`)}export{u as a,o as c,n as d,s as g,a as u};

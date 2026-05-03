@@ -1,0 +1,11 @@
+services:
+  emims:
+    build: .
+    container_name: emims
+    ports:
+      - "8080:8080"
+    environment:
+      - TZ=Asia/Shanghai
+      - NACOS_USERNAME=${NACOS_USERNAME:-nacos}
+      - NACOS_PASSWORD=${NACOS_PASSWORD:-nacos}
+    restart: unless-stopped

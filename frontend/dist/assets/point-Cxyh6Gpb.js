@@ -1,0 +1,1 @@
+import{r as e}from"./request-DwQyWxDa.js";function o(t){return e.get("/base/point/page",{params:t})}function a(t){return e.get("/base/point/all",{params:t})}function i(t){return e.post("/base/point",t)}function r(t){return e.put("/base/point",t)}function u(t){return e.delete(`/base/point/${t}`)}export{o as a,i as c,u as d,a as g,r as u};

@@ -1,0 +1,1 @@
+import{r}from"./request-DwQyWxDa.js";function o(e){return r.get("/sample/record/page",{params:e})}function u(e){return r.post("/sample/record",e)}function c(e){return r.put("/sample/record",e)}function s(e,t){return r.put(`/sample/record/${e}/status`,t)}function d(e){return r.delete(`/sample/record/${e}`)}export{c as a,u as c,d,o as g,s as u};
